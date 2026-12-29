@@ -15,7 +15,6 @@ parse_git_branch() {
 export PS1="$red[$purple\u$green@$blue\h$red\$(parse_git_branch) $yellow\w$red]$NC\$ "
 
 stty -ixon
-set -o vi
 shopt -s autocd
 
 eval "$(fzf --bash)"
